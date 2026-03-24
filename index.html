@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primo's Pizzeria — New York Style Pizza</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- STICKY NAV -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-main">Primo's</span>
+        <span class="logo-sub">Pizzeria</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#menu" class="btn-order">Order Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="#menu" class="btn-order mobile-order">Order Now</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Handcrafted Since 1998</p>
+      <h1>New York Style Pizza<br/>with a <span class="accent">Homestyle</span> Touch</h1>
+      <p class="hero-sub">Fresh dough. Real ingredients. Made with love — every single pie.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary">View Our Menu</a>
+        <a href="#about" class="btn-ghost">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES BAR -->
+  <div class="features-bar">
+    <div class="feature">
+      <span class="feat-icon">🍕</span>
+      <div>
+        <strong>Fresh Daily Dough</strong>
+        <p>Made in-house every morning</p>
+      </div>
+    </div>
+    <div class="feature">
+      <span class="feat-icon">🧀</span>
+      <div>
+        <strong>Premium Ingredients</strong>
+        <p>Real mozzarella, imported sauces</p>
+      </div>
+    </div>
+    <div class="feature">
+      <span class="feat-icon">🔥</span>
+      <div>
+        <strong>Wood-Fired Ovens</strong>
+        <p>Crispy crust every time</p>
+      </div>
+    </div>
+    <div class="feature">
+      <span class="feat-icon">🚗</span>
+      <div>
+        <strong>Fast Delivery</strong>
+        <p>Hot to your door in 30 min</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CATEGORY HIGHLIGHTS -->
+  <section class="categories" id="menu">
+    <div class="container">
+      <p class="section-eyebrow">What We Serve</p>
+      <h2 class="section-title">Something for Everyone</h2>
+      <div class="cat-grid">
+        <div class="cat-card">
+          <div class="cat-img" style="background-image:url('images/pizza.jpg')"></div>
+          <div class="cat-body">
+            <h3>Pizzas</h3>
+            <p>Classic NY slices, specialty pies, and custom-built masterpieces. Thin crust or Sicilian — your call.</p>
+            <a href="#pizza-menu" class="cat-link">See Pizzas →</a>
+          </div>
+        </div>
+        <div class="cat-card featured">
+          <div class="cat-img" style="background-image:url('images/wings.jpg')"></div>
+          <div class="cat-body">
+            <h3>Wings</h3>
+            <p>Crispy, sauced to perfection. Choose from Buffalo, Honey BBQ, Garlic Parmesan, and more.</p>
+            <a href="#wings-menu" class="cat-link">See Wings →</a>
+          </div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img" style="background-image:url('images/subs.jpg')"></div>
+          <div class="cat-body">
+            <h3>Subs &amp; Salads</h3>
+            <p>Overstuffed hoagies and fresh-tossed salads to round out your meal.</p>
+            <a href="#subs-menu" class="cat-link">See Subs →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL MENU -->
+  <section class="full-menu" id="pizza-menu">
+    <div class="container">
+      <p class="section-eyebrow">Our Menu</p>
+      <h2 class="section-title">The Full Lineup</h2>
+
+      <div class="menu-tabs">
+        <button class="tab active" data-tab="pizzas">Pizzas</button>
+        <button class="tab" data-tab="wings" id="wings-menu">Wings</button>
+        <button class="tab" data-tab="subs" id="subs-menu">Subs &amp; Salads</button>
+        <button class="tab" data-tab="drinks">Drinks &amp; Desserts</button>
+      </div>
+
+      <div class="menu-panel active" id="tab-pizzas">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Margherita</h4><span class="price">$14</span>
+            </div>
+            <p>San Marzano tomato sauce, fresh mozzarella, basil</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Pepperoni Classic</h4><span class="price">$16</span>
+            </div>
+            <p>Whole-milk mozzarella, sliced pepperoni, house red sauce</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>The Works</h4><span class="price">$20</span>
+            </div>
+            <p>Pepperoni, sausage, mushrooms, onions, green peppers, black olives</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>BBQ Chicken</h4><span class="price">$19</span>
+            </div>
+            <p>Smoky BBQ sauce, grilled chicken, red onion, cilantro, mozzarella</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>White Garlic</h4><span class="price">$17</span>
+            </div>
+            <p>Olive oil, roasted garlic, ricotta, mozzarella, fresh spinach</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Meat Lover's</h4><span class="price">$22</span>
+            </div>
+            <p>Pepperoni, sausage, bacon, ham, ground beef — the full stack</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Veggie Delight</h4><span class="price">$16</span>
+            </div>
+            <p>Mushrooms, roasted red peppers, artichoke hearts, kalamata olives, feta</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Buffalo Chicken</h4><span class="price">$19</span>
+            </div>
+            <p>Frank's RedHot, grilled chicken, blue cheese crumbles, celery</p>
+          </div>
+        </div>
+        <p class="menu-note">All pies available in 12", 16", or Sicilian sheet. Gluten-free crust +$3.</p>
+      </div>
+
+      <div class="menu-panel" id="tab-wings">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Buffalo Wings</h4><span class="price">$12 / $20</span>
+            </div>
+            <p>Classic Frank's RedHot butter sauce. 8 or 16 count.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Honey BBQ Wings</h4><span class="price">$12 / $20</span>
+            </div>
+            <p>Sweet and smoky house BBQ glaze. 8 or 16 count.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Garlic Parmesan</h4><span class="price">$13 / $21</span>
+            </div>
+            <p>Roasted garlic butter, fresh Parm, parsley. 8 or 16 count.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Lemon Pepper Dry Rub</h4><span class="price">$12 / $20</span>
+            </div>
+            <p>Zesty dry seasoning blend, no sauce needed. 8 or 16 count.</p>
+          </div>
+        </div>
+        <p class="menu-note">All wings served with celery sticks and your choice of ranch or blue cheese.</p>
+      </div>
+
+      <div class="menu-panel" id="tab-subs">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Italian Sub</h4><span class="price">$11</span>
+            </div>
+            <p>Ham, salami, capicola, provolone, lettuce, tomato, onion, Italian dressing</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Meatball Parm</h4><span class="price">$12</span>
+            </div>
+            <p>House meatballs, marinara, smothered in mozzarella — toasted to order</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Chicken Parm</h4><span class="price">$13</span>
+            </div>
+            <p>Breaded chicken cutlet, marinara, melted mozzarella on a toasted roll</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Caesar Salad</h4><span class="price">$10</span>
+            </div>
+            <p>Romaine, house-made Caesar dressing, croutons, shaved Parmesan</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Greek Salad</h4><span class="price">$11</span>
+            </div>
+            <p>Mixed greens, cucumber, tomato, feta, kalamata olives, red onion, Greek vinaigrette</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Antipasto Salad</h4><span class="price">$13</span>
+            </div>
+            <p>Salami, ham, capicola, provolone, pepperoncini, olives on crisp greens</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-drinks">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Soft Drinks</h4><span class="price">$3</span>
+            </div>
+            <p>Coke, Diet Coke, Sprite, Orange, Lemonade — free refills on dine-in</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Craft Root Beer</h4><span class="price">$4</span>
+            </div>
+            <p>House-made creamy vanilla root beer on tap</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Cannoli</h4><span class="price">$5</span>
+            </div>
+            <p>Crispy shell, house ricotta filling, mini chocolate chips — imported from Brooklyn</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Tiramisu</h4><span class="price">$6</span>
+            </div>
+            <p>Classic Italian dessert, made fresh in-house daily</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-img-wrap">
+        <div class="about-img" style="background-image:url('images/about.jpg')"></div>
+        <div class="about-badge">Est. 1998</div>
+      </div>
+      <div class="about-text">
+        <p class="section-eyebrow">Our Story</p>
+        <h2>Two Friends. One Oven.<br/>A Lifetime of Pizza.</h2>
+        <p>Primo's started in a tiny kitchen in 1998 when two childhood friends — Tony and Marco — decided that their hometown deserved real New York pizza. They drove up to Brooklyn, apprenticed under a master pizzaiolo, and came back with everything they needed.</p>
+        <p>Today, we still use Tony's grandmother's sauce recipe, hand-stretch every dough, and refuse to cut corners. Our team is like family, and every customer who walks through our door gets treated like one too.</p>
+        <div class="about-stats">
+          <div class="stat"><span>25+</span><p>Years Serving</p></div>
+          <div class="stat"><span>50k+</span><p>Pies Sold</p></div>
+          <div class="stat"><span>4.9★</span><p>Avg. Rating</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <p class="section-eyebrow">What People Say</p>
+      <h2 class="section-title">Don't Take Our Word For It</h2>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Honestly the best pizza I've had outside of New York City. The crust is perfect — crispy on the outside, chewy in the middle. We order every Friday."</p>
+          <cite>— Sarah M., Google Review</cite>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Their wings are absolutely ridiculous. Garlic Parmesan is life-changing. But don't sleep on the meatball sub — it's enormous and incredible."</p>
+          <cite>— James R., Yelp</cite>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"We've tried every pizza place in town. Primo's is on another level. The owners actually care about what they're making and it shows in every bite."</p>
+          <cite>— Angela T., Facebook</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="section-eyebrow">Food &amp; Vibes</p>
+      <h2 class="section-title">Fresh Out the Oven</h2>
+      <div class="gallery-grid">
+        <div class="gal-img g1" style="background-image:url('images/gallery1.jpg')"></div>
+        <div class="gal-img g2" style="background-image:url('images/gallery2.jpg')"></div>
+        <div class="gal-img g3" style="background-image:url('images/gallery3.jpg')"></div>
+        <div class="gal-img g4" style="background-image:url('images/gallery4.jpg')"></div>
+        <div class="gal-img g5" style="background-image:url('images/gallery5.jpg')"></div>
+        <div class="gal-img g6" style="background-image:url('images/gallery6.jpg')"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / HOURS -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow">Find Us</p>
+        <h2>Come Hungry,<br/>Leave Happy</h2>
+        <div class="info-block">
+          <h4>Address</h4>
+          <p>123 Main Street<br/>Springfield, ST 12345</p>
+        </div>
+        <div class="info-block">
+          <h4>Hours</h4>
+          <p>Mon – Thu: 11am – 10pm<br/>
+             Fri – Sat: 11am – 11pm<br/>
+             Sunday: 12pm – 9pm</p>
+        </div>
+        <div class="info-block">
+          <h4>Phone</h4>
+          <p><a href="tel:+15551234567">(555) 123-4567</a></p>
+        </div>
+        <div class="info-block">
+          <h4>Email</h4>
+          <p><a href="mailto:hello@primospizzeria.com">hello@primospizzeria.com</a></p>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Yelp">Yelp</a>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Email Address" required />
+          </div>
+          <input type="text" placeholder="Subject" />
+          <textarea rows="5" placeholder="Your message..." required></textarea>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-main">Primo's</span>
+        <span class="logo-sub">Pizzeria</span>
+        <p>New York Style. Homestyle Heart.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2024 Primo's Pizzeria. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
